@@ -1,0 +1,8 @@
+[
+  { "id": "daksa", "nama": "Fisik (daksa)", "deskripsi": "Hambatan gerak, misalnya pengguna kursi roda, amputasi, atau kelumpuhan sebagian." },
+  { "id": "netra", "nama": "Sensorik netra", "deskripsi": "Tunanetra atau low vision; biasa bekerja dengan pembaca layar, pembesar layar, atau braille." },
+  { "id": "rungu", "nama": "Sensorik rungu", "deskripsi": "Tuli atau hambatan pendengaran; biasa berkomunikasi tertulis, dengan bahasa isyarat (BISINDO), atau alat bantu dengar." },
+  { "id": "wicara", "nama": "Sensorik wicara", "deskripsi": "Hambatan berbicara; biasa berkomunikasi tertulis atau dengan alat bantu komunikasi." },
+  { "id": "intelektual", "nama": "Intelektual", "deskripsi": "Hambatan fungsi berpikir; terbantu instruksi sederhana, tugas terstruktur, dan pendampingan kerja." },
+  { "id": "mental", "nama": "Mental (psikososial)", "deskripsi": "Kondisi psikososial; terbantu jadwal fleksibel, lingkungan kerja tenang, dan dukungan atasan." }
+]

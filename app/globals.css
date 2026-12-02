@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
+/* Identitas SetaraKerja: indigo (kepercayaan, regulasi) + kunyit (sorotan temuan), sama dengan infografis */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #F2F4F8;
+  --paper: #FFFFFF;
+  --ink: #18223D;
+  --muted: #56607A;
+  --line: #D9DEE8;
+  --indigo: #2F3E8F;
+  --indigo-soft: #E3E7F7;
+  --kunyit: #B97A12;
+  --kunyit-soft: #FBEFD5;
+  --sage: #2E7D67;
+  --sage-soft: #DCEFE8;
+  --flag: #C2452D;
+  --flag-soft: #F8E1DB;
+  --on-indigo: #FFFFFF;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --bg: #10152A; --paper: #182040; --ink: #ECEFF8; --muted: #A5ADC6; --line: #2C3660;
+    --indigo: #9DAAF2; --indigo-soft: #243070; --kunyit: #F0B84E; --kunyit-soft: #4A3A16;
+    --sage: #6CCBA9; --sage-soft: #173F35; --flag: #F08A74; --flag-soft: #4A2219; --on-indigo: #10152A;
+    color-scheme: dark;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme inline {
+  --color-bg: var(--bg);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-indigo: var(--indigo);
+  --color-indigo-soft: var(--indigo-soft);
+  --color-kunyit: var(--kunyit);
+  --color-kunyit-soft: var(--kunyit-soft);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-flag: var(--flag);
+  --color-flag-soft: var(--flag-soft);
+  --color-on-indigo: var(--on-indigo);
+  --font-sans: var(--font-jakarta), "Segoe UI", system-ui, sans-serif;
+  --font-display: var(--font-bricolage), "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
 }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+h1, h2, h3 { text-wrap: balance; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pulse-dot { animation: pulse-dot 1.2s ease-in-out infinite; }
+  @keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+}
+
+:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }

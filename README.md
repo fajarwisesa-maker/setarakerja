@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SetaraKerja Agent — Aplikasi
 
-## Getting Started
+Agent AI yang menandai syarat lowongan yang menyingkirkan pelamar disabilitas, memetakan tugas ke ragam disabilitas, dan menulis ulang lowongan agar inklusif. Konteks lengkap: `../KONTEKS-SetaraKerja.md`.
 
-First, run the development server:
+## Menjalankan
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local     # isi salah satu opsi: Gemini gratis, Netra, atau Claude
+npm run dev                    # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- `/` — analisis satu lowongan (teks, URL, atau poster gambar), langkah agent tampil live
+- `/dashboard` — skor per perusahaan dari hasil batch
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Bukti 50 lowongan
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Salin `../evidence/postings.template.csv` menjadi `../evidence/postings.csv`, isi 50 lowongan publik (salin manual + URL).
+2. `npm run batch` — menulis `../evidence/results.json`, `../evidence/review.csv`, `../evidence/summary.md`, dan `public/hasil-batch.json` (data dashboard). Bisa dihentikan dan dilanjutkan; id yang sudah selesai dilewati. `npm run batch -- --ulang` untuk mengulang semua.
+3. Isi kolom `setuju` (ya/tidak) di `review.csv`, lalu `npm run presisi` — presisi ditambahkan ke `summary.md`.
 
-## Learn More
+## Cara kerja
 
-To learn more about Next.js, take a look at the following resources:
+| Langkah | Siapa yang mengerjakan |
+|---|---|
+| Baca | Kode (teks/URL); Claude vision untuk poster |
+| Tandai | Leksikon deterministik (`lib/kb/lexicon.json`) + Claude menalar konteks posisi |
+| Petakan | Claude, memilih akomodasi hanya dari `lib/kb/accommodations.json` |
+| Akomodasi | Kode (ambil teks & biaya dari pustaka) |
+| Tulis ulang | Claude |
+| Skor | Kode: 100 − 25×tinggi − 12×sedang − 5×perlu kaji |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Model: diatur di `lib/llm.ts`. Penyedia `openai` = API kompatibel OpenAI (Gemini free tier, Netra Runtime, Groq); penyedia `anthropic` = Claude (default `claude-haiku-5-5`). Output divalidasi zod; untuk model kompatibel OpenAI, output yang tidak sesuai skema dicoba ulang sekali.
+- Dasar hukum hanya dari `lib/kb/legal_basis.json`; entri bertanda `perlu_verifikasi: true` wajib dicek sebelum dipakai di submission.
+- Kutipan temuan yang tidak ada persis di teks lowongan dibuang (penjaga halusinasi).
+- Agent tidak menilai kandidat.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## File penting
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `lib/agent.ts` — orkestrasi 5 langkah
+- `lib/kb/*.json` — basis pengetahuan (diperbarui Sam)
+- `app/api/analisis/route.ts` — API streaming NDJSON
+- `components/` — UI analisis, hasil, dashboard
+- `scripts/batch.ts`, `scripts/presisi.ts` — bukti Level 4
