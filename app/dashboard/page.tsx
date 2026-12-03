@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { Dashboard } from "@/components/Dashboard";
+import AppShell from "@/components/app-shell";
 
 export const metadata: Metadata = { title: "Dashboard pengawas · SetaraKerja" };
 
 export default function DashboardPage() {
-  return <Dashboard />;
+  return <AppShell tabAwal="dashboard" />;
 }

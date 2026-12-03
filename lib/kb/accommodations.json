@@ -1,20 +1,266 @@
 [
-  { "id": "pembaca_layar", "ragam": ["netra"], "kebutuhan": "Membaca dan menulis di komputer", "akomodasi": "Pembaca layar gratis (NVDA) dan dokumen yang bisa dibaca mesin", "biaya": "rendah", "sumber": "NV Access (nvaccess.org)" },
-  { "id": "pembesar_layar", "ragam": ["netra"], "kebutuhan": "Membaca layar untuk low vision", "akomodasi": "Pembesar layar bawaan sistem operasi dan monitor lebih besar", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "dokumen_aksesibel", "ragam": ["netra", "intelektual"], "kebutuhan": "Memahami dokumen kerja", "akomodasi": "Dokumen digital yang aksesibel (bukan hasil pindai), bahasa sederhana bila perlu", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "komunikasi_tertulis", "ragam": ["rungu", "wicara"], "kebutuhan": "Berkomunikasi dengan rekan dan atasan", "akomodasi": "Komunikasi utama lewat chat, email, dan catatan rapat tertulis", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "takarir_rapat", "ragam": ["rungu"], "kebutuhan": "Mengikuti rapat", "akomodasi": "Takarir otomatis (caption) pada rapat daring", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "juru_bahasa_isyarat", "ragam": ["rungu"], "kebutuhan": "Rapat penting, pelatihan, wawancara", "akomodasi": "Juru bahasa isyarat (BISINDO) untuk agenda tertentu", "biaya": "sedang", "sumber": "Job Accommodation Network (askjan.org); perlu sumber lokal" },
-  { "id": "notifikasi_visual", "ragam": ["rungu"], "kebutuhan": "Menerima tanda bahaya dan notifikasi", "akomodasi": "Alarm dan notifikasi visual atau getar", "biaya": "sedang", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "meja_akses", "ragam": ["daksa"], "kebutuhan": "Bekerja di meja", "akomodasi": "Meja dengan tinggi yang bisa diatur dan ruang untuk kursi roda", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "akses_gedung", "ragam": ["daksa", "netra"], "kebutuhan": "Masuk dan bergerak di kantor", "akomodasi": "Ramp, lift, toilet aksesibel, dan jalur bebas hambatan", "biaya": "tinggi", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "kerja_jarak_jauh", "ragam": ["daksa", "mental"], "kebutuhan": "Mengurangi hambatan perjalanan dan lingkungan", "akomodasi": "Opsi kerja dari rumah sebagian atau penuh untuk tugas berbasis komputer", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "perangkat_input", "ragam": ["daksa"], "kebutuhan": "Mengetik dan memakai mouse", "akomodasi": "Keyboard/mouse alternatif atau perangkat lunak pengetik suara", "biaya": "sedang", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "jadwal_fleksibel", "ragam": ["mental", "daksa"], "kebutuhan": "Mengatur energi, terapi, atau kontrol kesehatan", "akomodasi": "Jam kerja fleksibel dan izin untuk kontrol rutin", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "ruang_tenang", "ragam": ["mental", "intelektual"], "kebutuhan": "Konsentrasi", "akomodasi": "Tempat kerja yang lebih tenang atau peredam bising", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "instruksi_terstruktur", "ragam": ["intelektual", "mental"], "kebutuhan": "Memahami tugas", "akomodasi": "Instruksi tertulis langkah demi langkah dan daftar periksa", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "pendamping_kerja", "ragam": ["intelektual"], "kebutuhan": "Beradaptasi di tempat kerja", "akomodasi": "Rekan pendamping (buddy) atau job coach di masa awal", "biaya": "sedang", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "alat_bantu_komunikasi", "ragam": ["wicara"], "kebutuhan": "Berbicara dengan pelanggan atau tim", "akomodasi": "Aplikasi teks-ke-suara atau papan komunikasi", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "penyesuaian_tugas", "ragam": ["daksa", "netra", "rungu", "wicara", "intelektual", "mental"], "kebutuhan": "Tugas non-inti yang sulit dikerjakan", "akomodasi": "Tukar tugas non-inti dengan rekan tim", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" },
-  { "id": "seleksi_aksesibel", "ragam": ["daksa", "netra", "rungu", "wicara", "intelektual", "mental"], "kebutuhan": "Mengikuti tes dan wawancara", "akomodasi": "Formulir lamaran aksesibel, waktu tes tambahan, dan format wawancara yang disesuaikan", "biaya": "rendah", "sumber": "Job Accommodation Network (askjan.org)" }
+  {
+    "id": "AKM-01",
+    "ragam": [
+      "netra"
+    ],
+    "kebutuhan": "Membaca dan mengolah dokumen digital, email, serta lembar kerja (spreadsheet)",
+    "akomodasi": "Perangkat lunak pembaca layar (screen reader seperti NVDA) dan struktur dokumen digital aksesibel (heading dan teks alternatif)",
+    "biaya": "rendah",
+    "keterangan_biaya": "Gratis untuk perangkat lunak open-source (NVDA) dengan penyesuaian format dokumen internal",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & PP No. 60 Tahun 2020; Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-02",
+    "ragam": [
+      "netra"
+    ],
+    "kebutuhan": "Layanan informasi pelanggan atau pusat bantuan berbasis komputer (helpdesk/CRM)",
+    "akomodasi": "Integrasi screen reader dengan aplikasi layanan berbasis web yang mendukung navigasi pintasan papan ketik (keyboard-accessible)",
+    "biaya": "rendah",
+    "keterangan_biaya": "Konfigurasi aksesibilitas peramban dan pintasan papan ketik tanpa pengadaan perangkat keras baru",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50; Pedoman Direktori Pekerjaan Tunanetra Mitra Netra (2025)"
+  },
+  {
+    "id": "AKM-03",
+    "ragam": [
+      "netra"
+    ],
+    "kebutuhan": "Mobilitas mandiri di area gedung kantor, ruang rapat, dan fasilitas bersama",
+    "akomodasi": "Penanda jalur pemandu (tactile paving), label Braille pada pintu ruangan serta tombol lift, dan orientasi lingkungan kerja saat onboarding",
+    "biaya": "sedang",
+    "keterangan_biaya": "Pengadaan papan nama Braille dan penyesuaian marka jalur di area kantor",
+    "sumber": "PP No. 60 Tahun 2020 tentang Unit Layanan Disabilitas Bidang Ketenagakerjaan"
+  },
+  {
+    "id": "AKM-04",
+    "ragam": [
+      "netra"
+    ],
+    "kebutuhan": "Memeriksa arsip cetak fisik atau berkas administrasi non-digital",
+    "akomodasi": "Pemindai dokumen berkecepatan standar dengan perangkat lunak OCR (Optical Character Recognition) yang terhubung ke pembaca layar",
+    "biaya": "sedang",
+    "keterangan_biaya": "Pengadaan satu unit pemindai dokumen dan perangkat lunak pengenal karakter",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-05",
+    "ragam": [
+      "rungu"
+    ],
+    "kebutuhan": "Mengikuti rapat koordinasi tim daring maupun diskusi proyek harian",
+    "akomodasi": "Pengaktifan takarir langsung (live captioning) pada platform rapat daring dan pembagian ringkasan notulensi tertulis",
+    "biaya": "rendah",
+    "keterangan_biaya": "Fitur bawaan pada aplikasi konferensi video dan prosedur pencatatan tim",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & PP No. 60 Tahun 2020"
+  },
+  {
+    "id": "AKM-06",
+    "ragam": [
+      "rungu"
+    ],
+    "kebutuhan": "Berkoordinasi dengan rekan kerja atau melayani pengunjung di meja front-office",
+    "akomodasi": "Kanal komunikasi berbasis teks (pesan instan internal, email, atau layar/papan komunikasi teks di meja layanan)",
+    "biaya": "rendah",
+    "keterangan_biaya": "Memanfaatkan perangkat kerja dan aplikasi pesan yang sudah tersedia di kantor",
+    "sumber": "Pedoman Akomodasi yang Layak ILO untuk Penyandang Disabilitas Sensorik"
+  },
+  {
+    "id": "AKM-07",
+    "ragam": [
+      "rungu"
+    ],
+    "kebutuhan": "Merespons tanda peringatan keselamatan kerja dan evakuasi darurat di gedung",
+    "akomodasi": "Pemasangan lampu strobo (alarm visual berkedip) yang terintegrasi dengan sistem alarm kebakaran di ruang kerja dan toilet",
+    "biaya": "sedang",
+    "keterangan_biaya": "Penambahan modul lampu isyarat visual pada sistem keselamatan gedung",
+    "sumber": "PP No. 60 Tahun 2020 & Standar Aksesibilitas Bangunan Gedung"
+  },
+  {
+    "id": "AKM-08",
+    "ragam": [
+      "rungu"
+    ],
+    "kebutuhan": "Mengikuti pelatihan karyawan baru (onboarding), seminar, atau sesi evaluasi kinerja",
+    "akomodasi": "Penyediaan Juru Bahasa Isyarat (JBI) tersertifikasi atau juru ketik real-time selama sesi berlangsung",
+    "biaya": "sedang",
+    "keterangan_biaya": "Jasa JBI sesuai durasi kegiatan pelatihan atau pertemuan formal",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & PP No. 60 Tahun 2020"
+  },
+  {
+    "id": "AKM-09",
+    "ragam": [
+      "wicara"
+    ],
+    "kebutuhan": "Menangani pertanyaan, tiket bantuan, atau keluhan pelanggan",
+    "akomodasi": "Pengalihan kanal komunikasi dari panggilan suara ke live chat, email, atau sistem tiket berbasis teks",
+    "biaya": "rendah",
+    "keterangan_biaya": "Penyesuaian pembagian tugas kanal komunikasi tanpa biaya perangkat tambahan",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-10",
+    "ragam": [
+      "wicara"
+    ],
+    "kebutuhan": "Menyampaikan laporan progres kerja atau presentasi dalam rapat tim",
+    "akomodasi": "Penyampaian materi melalui salindia terstruktur, dokumen ringkasan tertulis, serta penggunaan fitur chat rapat",
+    "biaya": "rendah",
+    "keterangan_biaya": "Penyesuaian format presentasi dan tata cara rapat internal",
+    "sumber": "PP No. 60 Tahun 2020 tentang Unit Layanan Disabilitas Bidang Ketenagakerjaan"
+  },
+  {
+    "id": "AKM-11",
+    "ragam": [
+      "wicara"
+    ],
+    "kebutuhan": "Berkomunikasi langsung dengan rekan kerja di ruang operasional atau gudang",
+    "akomodasi": "Aplikasi text-to-speech (teks ke suara) pada komputer kerja atau perangkat tablet komunikasi",
+    "biaya": "rendah",
+    "keterangan_biaya": "Menggunakan aplikasi pembaca teks gratis/bawaan pada perangkat kerja",
+    "sumber": "Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-12",
+    "ragam": [
+      "wicara"
+    ],
+    "kebutuhan": "Konfirmasi persetujuan dan koordinasi alur kerja lintas divisi",
+    "akomodasi": "Standarisasi persetujuan dan instruksi kerja melalui platform manajemen tugas digital tertulis",
+    "biaya": "rendah",
+    "keterangan_biaya": "Optimalisasi alur kerja digital yang sudah berjalan di perusahaan",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50"
+  },
+  {
+    "id": "AKM-13",
+    "ragam": [
+      "daksa"
+    ],
+    "kebutuhan": "Melaksanakan pekerjaan administratif, analisis data, atau pemrograman di meja kerja",
+    "akomodasi": "Meja kerja ergonomis dengan ketinggian yang dapat disesuaikan (adjustable desk) agar nyaman bagi pengguna kursi roda",
+    "biaya": "sedang",
+    "keterangan_biaya": "Pengadaan meja kerja ergonomis yang sesuai dengan dimensi kursi roda",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & PP No. 60 Tahun 2020"
+  },
+  {
+    "id": "AKM-14",
+    "ragam": [
+      "daksa"
+    ],
+    "kebutuhan": "Mengetik laporan dan mengoperasikan komputer dengan keterbatasan fungsi gerak tangan",
+    "akomodasi": "Papan ketik ergonomis, trackball mouse, atau perangkat lunak dikte suara (speech-to-text)",
+    "biaya": "sedang",
+    "keterangan_biaya": "Pengadaan perangkat input komputer adaptif sesuai kebutuhan individu",
+    "sumber": "Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-15",
+    "ragam": [
+      "daksa"
+    ],
+    "kebutuhan": "Mengakses ruang kerja, ruang rapat, dan toilet di gedung bertingkat",
+    "akomodasi": "Penempatan unit kerja di lantai yang terhubung lift/jalur landai (ramp), pintu ramah kursi roda, serta toilet aksesibel",
+    "biaya": "tinggi",
+    "keterangan_biaya": "Modifikasi fisik sarana gedung apabila belum tersedia jalur landai atau toilet aksesibel",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & PP No. 60 Tahun 2020"
+  },
+  {
+    "id": "AKM-16",
+    "ragam": [
+      "daksa"
+    ],
+    "kebutuhan": "Menyelesaikan pekerjaan berbasis digital tanpa ketergantungan kehadiran fisik harian",
+    "akomodasi": "Pengaturan kerja fleksibel atau kerja jarak jauh (hybrid/remote) untuk mengurangi hambatan mobilitas transportasi",
+    "biaya": "rendah",
+    "keterangan_biaya": "Penyesuaian kebijakan jadwal dan lokasi kerja tanpa belanja modal",
+    "sumber": "PP No. 60 Tahun 2020 & Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-17",
+    "ragam": [
+      "intelektual"
+    ],
+    "kebutuhan": "Menjalankan tugas operasional terstruktur seperti pengarsipan, pengemasan, atau input data rutin",
+    "akomodasi": "Panduan kerja visual langkah demi langkah (checklist bergambar) dengan bahasa instruksi yang sederhana dan lugas",
+    "biaya": "rendah",
+    "keterangan_biaya": "Penyusunan SOP visual internal oleh supervisor atau tim HR",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-18",
+    "ragam": [
+      "intelektual"
+    ],
+    "kebutuhan": "Beradaptasi dengan alur kerja dan aturan lingkungan kerja pada bulan-bulan awal",
+    "akomodasi": "Pendampingan rekan kerja terlatih (buddy system atau job coach) selama masa orientasi awal",
+    "biaya": "rendah",
+    "keterangan_biaya": "Penugasan mentor internal dari rekan satu tim",
+    "sumber": "PP No. 60 Tahun 2020 tentang Unit Layanan Disabilitas Bidang Ketenagakerjaan"
+  },
+  {
+    "id": "AKM-19",
+    "ragam": [
+      "intelektual"
+    ],
+    "kebutuhan": "Mengelola urutan tugas harian agar selesai tepat waktu",
+    "akomodasi": "Pembagian tugas besar menjadi langkah-langkah kecil, papan jadwal harian terstruktur, dan pengecekan progres rutin",
+    "biaya": "rendah",
+    "keterangan_biaya": "Penyesuaian metode supervisi dan alat bantu jadwal harian",
+    "sumber": "Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-20",
+    "ragam": [
+      "intelektual"
+    ],
+    "kebutuhan": "Mengoperasikan sistem pencatatan inventaris atau kasir sederhana",
+    "akomodasi": "Penyesuaian tampilan antarmuka aplikasi dengan pengelompokan kode warna dan ikon visual yang konsisten",
+    "biaya": "sedang",
+    "keterangan_biaya": "Konfigurasi antarmuka aplikasi internal agar lebih intuitif",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50"
+  },
+  {
+    "id": "AKM-21",
+    "ragam": [
+      "mental"
+    ],
+    "kebutuhan": "Menyelesaikan pekerjaan analitis, kreatif, atau administratif dengan tenggat terukur",
+    "akomodasi": "Pengaturan jam kerja fleksibel (jam mulai dan selesai lentur) untuk mengakomodasi jadwal konsultasi medis atau terapi berkala",
+    "biaya": "rendah",
+    "keterangan_biaya": "Penyesuaian kebijakan presensi tanpa mengurangi total jam kerja efektif",
+    "sumber": "UU No. 8 Tahun 2016 Pasal 50 & PP No. 60 Tahun 2020"
+  },
+  {
+    "id": "AKM-22",
+    "ragam": [
+      "mental"
+    ],
+    "kebutuhan": "Bekerja pada tugas yang membutuhkan fokus tinggi di ruang kantor terbuka",
+    "akomodasi": "Akses ke area kerja tenang (quiet zone) atau izin penggunaan peredam suara (noise-cancelling headphones) untuk mengurangi stimulasi berlebih",
+    "biaya": "rendah",
+    "keterangan_biaya": "Pengaturan zonasi meja kerja atau perangkat peredam bising sederhana",
+    "sumber": "Pedoman Akomodasi yang Layak ILO untuk Kesehatan Mental di Tempat Kerja"
+  },
+  {
+    "id": "AKM-23",
+    "ragam": [
+      "mental"
+    ],
+    "kebutuhan": "Menerima arahan proyek dan evaluasi hasil kerja dari atasan",
+    "akomodasi": "Penyampaian instruksi kerja, prioritas, dan umpan balik kinerja secara tertulis, jelas, serta terjadwal satu-lawan-satu",
+    "biaya": "rendah",
+    "keterangan_biaya": "Perbaikan praktik komunikasi manajerial tanpa biaya tambahan",
+    "sumber": "Pedoman Akomodasi yang Layak ILO"
+  },
+  {
+    "id": "AKM-24",
+    "ragam": [
+      "mental"
+    ],
+    "kebutuhan": "Kembali bekerja setelah menjalani masa perawatan atau pemulihan kesehatan mental",
+    "akomodasi": "Skema transisi beban kerja bertahap (phased return-to-work) dan akses layanan konseling karyawan (EAP)",
+    "biaya": "sedang",
+    "keterangan_biaya": "Penyesuaian distribusi beban kerja sementara dan layanan dukungan psikologis",
+    "sumber": "PP No. 60 Tahun 2020 & Pedoman Akomodasi yang Layak ILO"
+  }
 ]

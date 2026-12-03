@@ -1,0 +1,952 @@
+{
+  "dibuat_pada": "2026-12-03T12:15:12.749Z",
+  "ringkasan": {
+    "jumlah_lowongan": 50,
+    "jumlah_bermasalah": 18,
+    "persen_bermasalah": 36,
+    "rata_skor": 85.7,
+    "rata_durasi_detik": 10.8,
+    "frasa_teratas": [
+      {
+        "frasa": "sehat jasmani dan rohani",
+        "jumlah": 7
+      },
+      {
+        "frasa": "surat keterangan sehat",
+        "jumlah": 2
+      },
+      {
+        "frasa": "berpenampilan menarik",
+        "jumlah": 2
+      },
+      {
+        "frasa": "sehat jasmani & rohani",
+        "jumlah": 2
+      },
+      {
+        "frasa": "pria dengan tinggi minimal 165 cm, wanita dengan tinggi minimal 155 cm",
+        "jumlah": 2
+      },
+      {
+        "frasa": "tidak buta warna",
+        "jumlah": 2
+      },
+      {
+        "frasa": "sehat jasmani dan rohani.",
+        "jumlah": 1
+      },
+      {
+        "frasa": "mampu mengendarai kendaraan bermotor (memiliki sim c)",
+        "jumlah": 1
+      },
+      {
+        "frasa": "tinggi badan min. 165 cm",
+        "jumlah": 1
+      },
+      {
+        "frasa": "berpenampilan menarik, bersih, dan rapi",
+        "jumlah": 1
+      }
+    ]
+  },
+  "lowongan": [
+    {
+      "id": "L001",
+      "perusahaan": "Perusahaan A",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L001",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 10,
+      "temuan": []
+    },
+    {
+      "id": "L002",
+      "perusahaan": "Perusahaan B",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L002",
+      "url": "",
+      "skor": 75,
+      "durasi_detik": 7.9,
+      "temuan": [
+        {
+          "kutipan": "Sehat jasmani dan rohani",
+          "alasan": "Sering ditafsirkan sebagai 'fisik lengkap' sehingga menyingkirkan pelamar disabilitas, padahal tidak menyebut kemampuan kerja apa yang dibutuhkan.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L003",
+      "perusahaan": "Perusahaan C",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L003",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 11.9,
+      "temuan": []
+    },
+    {
+      "id": "L004",
+      "perusahaan": "Perusahaan B",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L004",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 8.1,
+      "temuan": []
+    },
+    {
+      "id": "L005",
+      "perusahaan": "Perusahaan D",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L005",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 18.2,
+      "temuan": []
+    },
+    {
+      "id": "L006",
+      "perusahaan": "Perusahaan E",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L006",
+      "url": "",
+      "skor": 75,
+      "durasi_detik": 13,
+      "temuan": [
+        {
+          "kutipan": "Sehat jasmani dan rohani.",
+          "alasan": "Sering ditafsirkan sebagai syarat fisik lengkap sehingga menyingkirkan pelamar disabilitas, padahal tugas inti posisi ini berfokus pada komunikasi, pemasaran, dan relasi klien yang dapat dilakukan dengan atau tanpa akomodasi yang layak.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L007",
+      "perusahaan": "Perusahaan F",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L007",
+      "url": "",
+      "skor": 63,
+      "durasi_detik": 15.8,
+      "temuan": [
+        {
+          "kutipan": "Sehat jasmani dan rohani",
+          "alasan": "Sering ditafsirkan sebagai syarat 'fisik lengkap' sehingga menyingkirkan pelamar penyandang disabilitas, padahal sebagian besar tugas pengemasan dan bantuan dapur dapat dilakukan dengan akomodasi yang layak.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Surat Keterangan Sehat",
+          "alasan": "Persyaratan surat keterangan sehat berisiko digunakan untuk mendiskriminasi pelamar disabilitas jika tidak difokuskan pada penilaian kemampuan fungsional untuk bekerja.",
+          "saran": "Tegaskan bahwa surat keterangan sehat bertujuan untuk menilai kemampuan menjalankan tugas, bukan sebagai pembatas bagi penyandang disabilitas.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L008",
+      "perusahaan": "Perusahaan G",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L008",
+      "url": "",
+      "skor": 95,
+      "durasi_detik": 7.6,
+      "temuan": [
+        {
+          "kutipan": "Mampu mengendarai kendaraan bermotor (Memiliki SIM C)",
+          "alasan": "Persyaratan kepemilikan SIM C dan kemampuan mengendarai kendaraan bermotor berpotensi menyaring penyandang disabilitas fisik tertentu. Namun, hal ini relevan jika mobilitas lapangan tinggi merupakan esensi dari tugas pemasaran mikro, meskipun tugas tersebut sebagian dapat dilakukan secara digital atau menggunakan moda transportasi alternatif yang wajar.",
+          "saran": "Ubah menjadi 'Memiliki mobilitas tinggi untuk kunjungan lapangan' atau sediakan fleksibilitas akomodasi bagi kandidat yang dapat melakukan kunjungan tanpa harus mengendarai motor sendiri.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "perlu_kaji",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L009",
+      "perusahaan": "Perusahaan D",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L009",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 5.4,
+      "temuan": []
+    },
+    {
+      "id": "L010",
+      "perusahaan": "Perusahaan H",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L010",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 5.8,
+      "temuan": []
+    },
+    {
+      "id": "L011",
+      "perusahaan": "Perusahaan I",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L011",
+      "url": "",
+      "skor": 63,
+      "durasi_detik": 15.2,
+      "temuan": [
+        {
+          "kutipan": "Sehat Jasmani dan Rohani",
+          "alasan": "Sering ditafsirkan sebagai syarat fisik tanpa cacat yang dapat menyingkirkan penyandang disabilitas, padahal penentuan kelayakan harus didasarkan pada kemampuan menjalankan tugas inti dengan atau tanpa akomodasi yang layak.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "berpenampilan menarik",
+          "alasan": "Syarat penampilan menarik bersifat subjektif dan tidak berkaitan langsung dengan tugas teknis atau administratif, serta berpotensi mendiskriminasi pelamar dengan perbedaan fisik.",
+          "saran": "Ganti dengan: berpenampilan rapi dan profesional.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L012",
+      "perusahaan": "Perusahaan J",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L012",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 6.2,
+      "temuan": []
+    },
+    {
+      "id": "L013",
+      "perusahaan": "Perusahaan K",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L013",
+      "url": "",
+      "skor": 51,
+      "durasi_detik": 25.8,
+      "temuan": [
+        {
+          "kutipan": "Tinggi Badan Min. 165 cm",
+          "alasan": "Syarat tinggi badan minimum sering kali tidak berkaitan langsung dengan kompetensi kerja pelaut dan berpotensi mendiskriminasi pelamar disabilitas fisik.",
+          "saran": "Hapus syarat tinggi badan atau sesuaikan hanya jika ada standar keselamatan evakuasi yang mutlak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Berpenampilan menarik, bersih, dan rapi",
+          "alasan": "Frasa berpenampilan menarik bersifat subjektif dan dapat menyingkirkan pelamar dengan perbedaan fisik atau disabilitas tertentu.",
+          "saran": "Ganti dengan: berpenampilan bersih dan rapi.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Sehat jasmani & rohani",
+          "alasan": "Persyaratan sehat jasmani sering ditafsirkan sebagai tubuh tanpa disabilitas, padahal sebagian besar tugas dapat dilakukan dengan penyesuaian yang layak.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L014",
+      "perusahaan": "Perusahaan L",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L014",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 7.4,
+      "temuan": []
+    },
+    {
+      "id": "L015",
+      "perusahaan": "Perusahaan M",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L015",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 9,
+      "temuan": []
+    },
+    {
+      "id": "L016",
+      "perusahaan": "Perusahaan N",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L016",
+      "url": "",
+      "skor": 88,
+      "durasi_detik": 10.1,
+      "temuan": [
+        {
+          "kutipan": "Berpenampilan rapi, profesional, & ramah.",
+          "alasan": "Syarat berpenampilan rapi, profesional, dan ramah berpotensi disalahartikan sebagai standar penampilan fisik tertentu yang dapat menyingkirkan pelamar penyandang disabilitas tertentu, padahal tugas inti berkaitan dengan kemampuan pelayanan dan komunikasi.",
+          "saran": "Ubah menjadi penekanan pada sikap kerja profesional, komunikasi yang baik, dan kerapian berpakaian tanpa batasan fisik tertentu.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L017",
+      "perusahaan": "Perusahaan A",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L017",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 8.9,
+      "temuan": []
+    },
+    {
+      "id": "L018",
+      "perusahaan": "Perusahaan H",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L018",
+      "url": "",
+      "skor": 21,
+      "durasi_detik": 9,
+      "temuan": [
+        {
+          "kutipan": "berpenampilan menarik",
+          "alasan": "Syarat penampilan menarik bersifat subjektif dan tidak berkaitan langsung dengan tugas pemagangan perbankan, berpotensi menyingkirkan pelamar dengan perbedaan fisik.",
+          "saran": "Ganti dengan: berpenampilan rapi dan profesional.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Pria dengan tinggi minimal 165 cm, Wanita dengan tinggi minimal 155 cm",
+          "alasan": "Batasan tinggi badan tidak relevan dengan tugas inti pemagangan perbankan administratif atau operasional dasar, sehingga mendiskriminasi pelamar disabilitas daksa atau kondisi fisik tertentu.",
+          "saran": "Hapus syarat tinggi badan karena tidak berkaitan dengan kompetensi kerja.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Sehat jasmani dan Rohani",
+          "alasan": "Frasa umum ini sering digunakan untuk mengecualikan penyandang disabilitas tanpa melihat kemampuan mereka dalam menjalankan tugas magang.",
+          "saran": "Ganti dengan: mampu menjalankan tugas magang, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "tidak buta warna",
+          "alasan": "Persyaratan bebas buta warna tidak esensial untuk mayoritas tugas pemagangan di bidang perbankan yang berfokus pada administrasi dan pelayanan.",
+          "saran": "Hapus syarat ini kecuali ada tugas spesifik dalam magang yang mutlak memerlukan pembedaan warna.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "perlu_kaji",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Surat Keterangan Sehat",
+          "alasan": "Permintaan surat sehat rentan disalahartikan untuk menolak pelamar disabilitas jika tidak ditegaskan bahwa tujuannya menilai kapasitas kerja.",
+          "saran": "Tegaskan bahwa surat keterangan sehat menilai kemampuan fungsional untuk menjalankan tugas magang.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L019",
+      "perusahaan": "Perusahaan O",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L019",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 10.9,
+      "temuan": []
+    },
+    {
+      "id": "L020",
+      "perusahaan": "Perusahaan H",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L020",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 12.3,
+      "temuan": []
+    },
+    {
+      "id": "L021",
+      "perusahaan": "Perusahaan H",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L021",
+      "url": "",
+      "skor": 33,
+      "durasi_detik": 8.7,
+      "temuan": [
+        {
+          "kutipan": "Pria/Wanita berpenampilan menarik",
+          "alasan": "Persyaratan berpenampilan menarik bersifat subjektif dan tidak secara langsung berkaitan dengan tugas inti pemagangan perbankan, serta berpotensi mendiskriminasi pelamar dengan perbedaan fisik.",
+          "saran": "Ganti dengan: berpenampilan rapi dan profesional.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Pria dengan tinggi minimal 165 cm, Wanita dengan tinggi minimal 155 cm",
+          "alasan": "Syarat tinggi badan minimum tidak esensial untuk menjalankan tugas pemagangan dan pelatihan perbankan administratif atau operasional standar.",
+          "saran": "Hapus syarat tinggi badan minimum agar terbuka bagi berbagai kondisi fisik.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Sehat jasmani dan Rohani serta tidak buta warna (dibuktikan dengan Surat Keterangan Sehat)",
+          "alasan": "Frasa sehat jasmani sering ditafsirkan sebagai fisik tanpa disabilitas, padahal tidak semua disabilitas menghalangi tugas perbankan.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "tidak buta warna",
+          "alasan": "Syarat tidak buta warna umumnya tidak relevan untuk posisi pemagangan perbankan secara umum kecuali ada tugas spesifik yang membutuhkan identifikasi warna.",
+          "saran": "Pertahankan hanya jika tugas inti benar-benar membutuhkan pembedaan warna, dan sebutkan tugasnya.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "perlu_kaji",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L022",
+      "perusahaan": "Perusahaan P",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L022",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 7.4,
+      "temuan": []
+    },
+    {
+      "id": "L023",
+      "perusahaan": "Perusahaan P",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L023",
+      "url": "",
+      "skor": 75,
+      "durasi_detik": 8.4,
+      "temuan": [
+        {
+          "kutipan": "Sehat jasmani dan rohani",
+          "alasan": "Persyaratan ini sering disalahartikan sebagai keharusan memiliki fisik tanpa disabilitas, padahal tugas inti sebagai peserta ODP dapat dilakukan oleh penyandang disabilitas dengan atau tanpa akomodasi yang layak.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L024",
+      "perusahaan": "Perusahaan F",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L024",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 19.1,
+      "temuan": []
+    },
+    {
+      "id": "L025",
+      "perusahaan": "Perusahaan D",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L025",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 7.6,
+      "temuan": []
+    },
+    {
+      "id": "L026",
+      "perusahaan": "Perusahaan F",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L026",
+      "url": "",
+      "skor": 46,
+      "durasi_detik": 8.1,
+      "temuan": [
+        {
+          "kutipan": "Tinggi badan minimal Pria 160cm dan Wanita 155cm dengan postur proposional",
+          "alasan": "Syarat tinggi badan minimal tidak berkaitan langsung dengan tugas inti pelayanan informasi atau distribusi logistik, dan berpotensi menyingkirkan pelamar difabel fisik.",
+          "saran": "Hapus syarat tinggi badan minimal kecuali terdapat standar keselamatan operasional yang mewajibkan.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Sehat Jasmani dan rohani serta Tidak Buta Warna",
+          "alasan": "Frasa sehat jasmani dan rohani sering disalahartikan sebagai kewajiban memiliki fisik tanpa disabilitas, padahal tugas layanan pelanggan dapat dilakukan dengan akomodasi yang layak.",
+          "saran": "Ganti dengan: mampu menjalankan tugas pelayanan atau logistik dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Sehat Jasmani dan rohani serta Tidak Buta Warna",
+          "alasan": "Syarat bebas buta warna perlu dikaji apakah benar-benar esensial untuk tugas layanan pelanggan atau distribusi logistik.",
+          "saran": "Pertahankan syarat tidak buta warna hanya jika ada tugas spesifik yang mutlak memerlukan pembedaan warna secara visual.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "perlu_kaji",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Berpenampilan menarik, rapi dan sopan",
+          "alasan": "Kriteria penampilan menarik bersifat subjektif dan berisiko mendiskriminasi pelamar dengan perbedaan fisik atau disabilitas.",
+          "saran": "Ubah menjadi berpenampilan rapi dan profesional dalam menjalankan layanan kepada penumpang.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L027",
+      "perusahaan": "Perusahaan Q",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L027",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 5.1,
+      "temuan": []
+    },
+    {
+      "id": "L028",
+      "perusahaan": "Perusahaan N",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L028",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 10.2,
+      "temuan": []
+    },
+    {
+      "id": "L029",
+      "perusahaan": "Perusahaan D",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L029",
+      "url": "",
+      "skor": 75,
+      "durasi_detik": 13.3,
+      "temuan": [
+        {
+          "kutipan": "Sehat Jasmani & Rohani",
+          "alasan": "Sering ditafsirkan sebagai syarat fisik tanpa cacat yang dapat menyingkirkan penyandang disabilitas secara diskriminatif tanpa melihat kesesuaian dengan tugas inti pengamanan.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti pengamanan, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L030",
+      "perusahaan": "Perusahaan H",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L030",
+      "url": "",
+      "skor": 75,
+      "durasi_detik": 26,
+      "temuan": [
+        {
+          "kutipan": "Sehat jasmani dan rohani",
+          "alasan": "Persyaratan ini terlalu umum dan sering ditafsirkan sebagai keharusan memiliki fisik sempurna tanpa cacat, sehingga dapat menyingkirkan penyandang disabilitas yang sebenarnya mampu menjalankan tugas pelatihan pemagangan.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L031",
+      "perusahaan": "Perusahaan O",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L031",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 10.5,
+      "temuan": []
+    },
+    {
+      "id": "L032",
+      "perusahaan": "Perusahaan J",
+      "jenis": "BUMN",
+      "posisi": "Lowongan L032",
+      "url": "",
+      "skor": 51,
+      "durasi_detik": 10.4,
+      "temuan": [
+        {
+          "kutipan": "Sehat jasmani dan rohani",
+          "alasan": "Syarat ini sering ditafsirkan sebagai keharusan memiliki fisik yang sempurna tanpa mengakomodasi kebutuhan penyandang disabilitas yang sebenarnya mampu menjalankan tugas inti.",
+          "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Tinggi badan pria min. 170 cm",
+          "alasan": "Pembatasan tinggi badan minimal untuk posisi Receptionist tidak berkaitan langsung dengan kemampuan inti dalam melayani tamu dan berkomunikasi.",
+          "saran": "Hapus syarat tinggi badan atau sesuaikan hanya jika benar-benar merupakan tuntutan esensial operasional.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Tinggi badan wanita min. 160 cm",
+          "alasan": "Pembatasan tinggi badan minimal untuk posisi Receptionist tidak berkaitan langsung dengan kemampuan inti dalam melayani tamu dan berkomunikasi.",
+          "saran": "Hapus syarat tinggi badan atau sesuaikan hanya jika benar-benar merupakan tuntutan esensial operasional.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L033",
+      "perusahaan": "Perusahaan R",
+      "jenis": "swasta",
+      "posisi": "Lowongan L033",
+      "url": "",
+      "skor": 13,
+      "durasi_detik": 10.3,
+      "temuan": [
+        {
+          "kutipan": "Male with minimum height of 170 cms.",
+          "alasan": "Syarat tinggi badan minimum 170 cm untuk posisi Aviation Security membatasi pelamar secara diskriminatif tanpa kaitan langsung dengan tugas pengamanan inti.",
+          "saran": "Hapus syarat tinggi badan atau sesuaikan dengan standar keselamatan kerja yang objektif.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Male with minimum height of 168 cms.",
+          "alasan": "Syarat tinggi badan minimum 168 cm untuk posisi BTT Operator tidak berkaitan langsung dengan kompetensi pengoperasian alat.",
+          "saran": "Hapus syarat tinggi badan dan fokus pada kompetensi sertifikasi operator.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Neat appearance, disciplined, responsible, and excellent communication skills.",
+          "alasan": "Frasa penampilan rapi (neat appearance) berpotensi ditafsirkan secara subjektif yang mengecualikan kelompok disabilitas tertentu.",
+          "saran": "Ubah menjadi standar profesionalisme kerja yang objektif.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Male (min. 168 cms) and female (min. 158 cms)",
+          "alasan": "Pembatasan tinggi badan minimum untuk posisi Cargo Export/Import serta Passenger Services tidak esensial untuk tugas administratif dan layanan pelanggan.",
+          "saran": "Hilangkan persyaratan tinggi badan untuk membuka kesempatan yang setara bagi semua fisik.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L034",
+      "perusahaan": "Perusahaan S",
+      "jenis": "swasta",
+      "posisi": "Lowongan L034",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 10.3,
+      "temuan": []
+    },
+    {
+      "id": "L035",
+      "perusahaan": "Perusahaan T",
+      "jenis": "swasta",
+      "posisi": "Lowongan L035",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 10.3,
+      "temuan": []
+    },
+    {
+      "id": "L036",
+      "perusahaan": "Perusahaan U",
+      "jenis": "swasta",
+      "posisi": "Lowongan L036",
+      "url": "",
+      "skor": 75,
+      "durasi_detik": 8.7,
+      "temuan": [
+        {
+          "kutipan": "Bersedia ditempatkan di area sexual dengan kebutuhan perusahaan",
+          "alasan": "Penggunaan kata 'sexual' jelas merupakan salah ketik (typo) yang tidak senonoh atau diskriminatif dan membingungkan bagi pelamar, termasuk penyandang disabilitas.",
+          "saran": "Ubah kalimat menjadi 'Bersedia ditempatkan di area operasional sesuai kebutuhan perusahaan'.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "penalaran"
+        }
+      ]
+    },
+    {
+      "id": "L037",
+      "perusahaan": "Perusahaan V",
+      "jenis": "swasta",
+      "posisi": "Lowongan L037",
+      "url": "",
+      "skor": 75,
+      "durasi_detik": 8.2,
+      "temuan": [
+        {
+          "kutipan": "Attractive appearance & single",
+          "alasan": "Syarat penampilan menarik dan status belum menikah (single) tidak berkaitan dengan tugas inti melayani transaksi dan nasabah, serta diskriminatif bagi penyandang disabilitas dan status pernikahan tertentu.",
+          "saran": "Hapus syarat 'attractive appearance & single' atau ubah menjadi fokus pada kompetensi komunikasi dan pelayanan.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L038",
+      "perusahaan": "Perusahaan W",
+      "jenis": "swasta",
+      "posisi": "Lowongan L038",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 10.1,
+      "temuan": []
+    },
+    {
+      "id": "L039",
+      "perusahaan": "Perusahaan W",
+      "jenis": "swasta",
+      "posisi": "Lowongan L039",
+      "url": "",
+      "skor": 78,
+      "durasi_detik": 7.7,
+      "temuan": [
+        {
+          "kutipan": "Tinggi Badan min. 160 cm",
+          "alasan": "Syarat tinggi badan minimum dapat menyingkirkan pelamar disabilitas fisik tertentu yang sebenarnya mampu menjalankan tugas penyelamatan",
+          "saran": "Hapus syarat tinggi badan kecuali dapat dibuktikan sebagai standar keselamatan mutlak untuk tugas rescuer",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Tidak berkacamata",
+          "alasan": "Syarat tidak berkacamata dapat menyingkirkan pelamar dengan gangguan penglihatan ringan yang dapat dikoreksi dengan kacamata untuk bekerja secara efektif",
+          "saran": "Ubah syarat menjadi kemampuan penglihatan yang memadai dengan atau tanpa alat bantu koreksi",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "perlu_kaji",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Memiliki SIM A",
+          "alasan": "Kepemilikan SIM A perlu dikaji apakah mobilitas mengemudi kendaraan operasional merupakan tugas esensial atau dapat disesuaikan",
+          "saran": "Pertahankan hanya jika tugas mengemudi kendaraan darurat adalah bagian mutlak dari posisi ini",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "perlu_kaji",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L040",
+      "perusahaan": "Perusahaan X",
+      "jenis": "swasta",
+      "posisi": "Lowongan L040",
+      "url": "",
+      "skor": 63,
+      "durasi_detik": 13.9,
+      "temuan": [
+        {
+          "kutipan": "Memiliki kendaraan operasional & SIM C aktif",
+          "alasan": "Syarat kepemilikan SIM C menyingkirkan penyandang disabilitas daksa tertentu yang mungkin menggunakan moda transportasi modifikasi atau layanan transportasi lain untuk mobilitas kerja lapangan.",
+          "saran": "Ubah menjadi kemampuan mobilitas yang efektif untuk menjangkau area penempatan kerja.",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "tinggi",
+          "sumber": "leksikon"
+        },
+        {
+          "kutipan": "Berpenampilan rapi & profesional",
+          "alasan": "Persyaratan penampilan yang tidak spesifik berpotensi memunculkan subjektivitas dalam menilai standar penampilan bagi pelamar penyandang disabilitas.",
+          "saran": "Gunakan standar berpakaian yang rapi dan profesional secara umum tanpa dikaitkan dengan kondisi fisik tertentu.",
+          "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "sedang",
+          "sumber": "leksikon"
+        }
+      ]
+    },
+    {
+      "id": "L041",
+      "perusahaan": "Perusahaan Y",
+      "jenis": "swasta",
+      "posisi": "Lowongan L041",
+      "url": "",
+      "skor": 95,
+      "durasi_detik": 15.9,
+      "temuan": [
+        {
+          "kutipan": "Tidak memiliki riwayat alergi dan penyakit kronis",
+          "alasan": "Syarat kondisi medis umum dapat mengeksklusi penyandang disabilitas tertentu padahal tidak selalu berkaitan dengan kemampuan melakukan inspeksi pangan",
+          "saran": "Ubah menjadi fokus pada kemampuan kandidat untuk menjalankan tugas pemeriksaan mutu pangan",
+          "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+          "dasar_hukum_perlu_verifikasi": false,
+          "tingkat": "perlu_kaji",
+          "sumber": "penalaran"
+        }
+      ]
+    },
+    {
+      "id": "L042",
+      "perusahaan": "Perusahaan Z",
+      "jenis": "swasta",
+      "posisi": "Lowongan L042",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 9.4,
+      "temuan": []
+    },
+    {
+      "id": "L043",
+      "perusahaan": "Perusahaan AA",
+      "jenis": "swasta",
+      "posisi": "Lowongan L043",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 7,
+      "temuan": []
+    },
+    {
+      "id": "L044",
+      "perusahaan": "Perusahaan AB",
+      "jenis": "swasta",
+      "posisi": "Lowongan L044",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 10.3,
+      "temuan": []
+    },
+    {
+      "id": "L045",
+      "perusahaan": "Perusahaan AC",
+      "jenis": "swasta",
+      "posisi": "Lowongan L045",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 28.7,
+      "temuan": []
+    },
+    {
+      "id": "L046",
+      "perusahaan": "Perusahaan AD",
+      "jenis": "swasta",
+      "posisi": "Lowongan L046",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 6.8,
+      "temuan": []
+    },
+    {
+      "id": "L047",
+      "perusahaan": "Perusahaan AA",
+      "jenis": "swasta",
+      "posisi": "Lowongan L047",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 7.7,
+      "temuan": []
+    },
+    {
+      "id": "L048",
+      "perusahaan": "Perusahaan AE",
+      "jenis": "swasta",
+      "posisi": "Lowongan L048",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 9.1,
+      "temuan": []
+    },
+    {
+      "id": "L049",
+      "perusahaan": "Perusahaan AF",
+      "jenis": "swasta",
+      "posisi": "Lowongan L049",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 4.8,
+      "temuan": []
+    },
+    {
+      "id": "L050",
+      "perusahaan": "Perusahaan U",
+      "jenis": "swasta",
+      "posisi": "Lowongan L050",
+      "url": "",
+      "skor": 100,
+      "durasi_detik": 7.7,
+      "temuan": []
+    }
+  ]
+}

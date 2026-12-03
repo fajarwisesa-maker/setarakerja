@@ -1,61 +1,108 @@
 @import "tailwindcss";
 
-/* Identitas SetaraKerja: indigo (kepercayaan, regulasi) + kunyit (sorotan temuan), sama dengan infografis */
-:root {
-  --bg: #F2F4F8;
-  --paper: #FFFFFF;
-  --ink: #18223D;
-  --muted: #56607A;
-  --line: #D9DEE8;
-  --indigo: #2F3E8F;
-  --indigo-soft: #E3E7F7;
-  --kunyit: #B97A12;
-  --kunyit-soft: #FBEFD5;
-  --sage: #2E7D67;
-  --sage-soft: #DCEFE8;
-  --flag: #C2452D;
-  --flag-soft: #F8E1DB;
-  --on-indigo: #FFFFFF;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #10152A; --paper: #182040; --ink: #ECEFF8; --muted: #A5ADC6; --line: #2C3660;
-    --indigo: #9DAAF2; --indigo-soft: #243070; --kunyit: #F0B84E; --kunyit-soft: #4A3A16;
-    --sage: #6CCBA9; --sage-soft: #173F35; --flag: #F08A74; --flag-soft: #4A2219; --on-indigo: #10152A;
-    color-scheme: dark;
-  }
+@theme {
+  /* Palet referensi desain */
+  --color-brand-bg: #FAF8F3;
+  --color-brand-teal: #116B5B;
+  --color-brand-teal-dark: #0D5548;
+  --color-brand-navy: #172C3A;
+  --color-brand-lime: #C7ED78;
+  --color-brand-orange: #E58B67;
+  --color-brand-border: #E9E6DE;
+  --color-brand-muted: #64748B;
+
+  /* Token lama dipetakan ulang ke teal agar ResultView ikut serasi tanpa diubah */
+  --color-indigo-50: #EAF6F1;
+  --color-indigo-100: #D5EDE5;
+  --color-indigo-200: #B5DDD0;
+  --color-indigo-300: #8CCBB9;
+  --color-indigo-500: #2E8B79;
+  --color-indigo-600: #116B5B;
+  --color-indigo-700: #0D5548;
+  --color-indigo-800: #0A4438;
+  --color-red-50: #FDEDEA;
+  --color-red-100: #FAE0D4;
+  --color-red-200: #F3C5B0;
+  --color-red-500: #E58B67;
+  --color-red-700: #B93A2E;
+  --color-emerald-50: #EEF8DC;
+  --color-emerald-200: #D3EC93;
+  --color-emerald-500: #7CB518;
+  --color-emerald-700: #3F6B00;
+  --color-amber-50: #FFF4DC;
+  --color-amber-200: #F3DD9A;
+  --color-amber-700: #8A5F00;
+  --color-amber-800: #6E4B00;
+  --color-orange-50: #FDF0EA;
+  --color-orange-200: #F3C5B0;
+  --color-orange-700: #9A3F1D;
+  --color-sky-50: #E8EEF2;
+  --color-sky-200: #C3D1DA;
+  --color-sky-700: #172C3A;
 }
 
-@theme inline {
-  --color-bg: var(--bg);
-  --color-paper: var(--paper);
-  --color-ink: var(--ink);
-  --color-muted: var(--muted);
-  --color-line: var(--line);
-  --color-indigo: var(--indigo);
-  --color-indigo-soft: var(--indigo-soft);
-  --color-kunyit: var(--kunyit);
-  --color-kunyit-soft: var(--kunyit-soft);
-  --color-sage: var(--sage);
-  --color-sage-soft: var(--sage-soft);
-  --color-flag: var(--flag);
-  --color-flag-soft: var(--flag-soft);
-  --color-on-indigo: var(--on-indigo);
-  --font-sans: var(--font-jakarta), "Segoe UI", system-ui, sans-serif;
-  --font-display: var(--font-bricolage), "Segoe UI", system-ui, sans-serif;
-  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
-}
-
+:root { color-scheme: light; }
 body {
-  background: var(--bg);
-  color: var(--ink);
+  background: #FAF8F3;
+  color: #172C3A;
+  font-family: var(--font-dmsans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
-
-h1, h2, h3 { text-wrap: balance; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .pulse-dot { animation: pulse-dot 1.2s ease-in-out infinite; }
-  @keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+/* Judul: sans-serif tebal bergaya editorial, sesuai referensi */
+h1, h2, h3, .dsp { font-family: var(--font-dmsans), system-ui, sans-serif; letter-spacing: -0.025em; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid #116B5B; outline-offset: 2px; box-shadow: 0 0 0 6px #C7ED78;
 }
-
-:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }
+.card {
+  background: #fff; border: 1px solid #E9E6DE; border-radius: 1.25rem;
+  box-shadow: 0 1px 2px rgba(23, 44, 58, 0.04), 0 8px 24px -12px rgba(23, 44, 58, 0.08);
+  transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+}
+.hv:hover { box-shadow: 0 10px 28px -10px rgba(23, 44, 58, 0.16); transform: translateY(-2px); }
+.page-glow {
+  background:
+    radial-gradient(60% 70% at 85% 0%, rgba(229, 139, 103, 0.10), transparent 70%),
+    radial-gradient(50% 60% at 10% 10%, rgba(199, 237, 120, 0.12), transparent 70%);
+}
+/* Gerak ilustrasi hero (dimatikan otomatis oleh prefers-reduced-motion di bawah) */
+.fx { transform-box: fill-box; transform-origin: center; }
+@keyframes fx-float { 0%, 100% { translate: 0 0; rotate: 0deg } 50% { translate: 0 -10px; rotate: 1.2deg } }
+@keyframes fx-bob { 0%, 100% { translate: 0 0 } 50% { translate: 0 -9px } }
+@keyframes fx-breathe { 0%, 100% { scale: 1 } 50% { scale: 1.08 } }
+@keyframes fx-scan {
+  0%, 100% { translate: 0 0 }
+  25% { translate: -34px -26px }
+  50% { translate: -8px -62px }
+  75% { translate: 14px -30px }
+}
+@keyframes fx-line { 0%, 100% { opacity: 1 } 50% { opacity: .45 } }
+@keyframes fx-check { 0%, 100% { scale: 1 } 50% { scale: 1.18 } }
+.fx-float { animation: fx-float 6s ease-in-out infinite; }
+.fx-bob { animation: fx-bob 4.5s ease-in-out infinite; }
+.fx-breathe { animation: fx-breathe 7s ease-in-out infinite; }
+.fx-scan { animation: fx-scan 8s ease-in-out infinite; }
+.fx-line { animation: fx-line 3s ease-in-out infinite; }
+.fx-check { animation: fx-check 2.6s ease-in-out infinite; }
+/* Masuk halaman: fade-up bertahap. Atur jeda lewat style={{ "--d": "120ms" }} */
+@keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+.rise { animation: rise .6s cubic-bezier(.2,.7,.2,1) backwards; animation-delay: var(--d, 0ms); }
+@keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+.fade-in { animation: fade .3s ease-out both; }
+/* Kilau tipis yang lewat di tombol utama */
+@keyframes sheen { 0%, 70% { transform: translateX(-120%) skewX(-20deg) } 100% { transform: translateX(260%) skewX(-20deg) } }
+.btn-sheen { position: relative; overflow: hidden; }
+.btn-sheen::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 40%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.28), transparent); animation: sheen 4.5s ease-in-out infinite; pointer-events: none; }
+.btn-sheen:disabled::after { display: none; }
+@keyframes shield-beat { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.07) } }
+.fx-shield { animation: shield-beat 3.2s ease-in-out infinite; }
+@keyframes fx-grow { from { transform: scaleY(0) } to { transform: scaleY(1) } }
+.fx-grow { transform-origin: bottom; animation: fx-grow .7s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes fx-draw { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+.fx-draw { stroke-dasharray: 1; animation: fx-draw 1.4s ease-out .4s both; }
+@keyframes fx-dot { from { opacity: 0; transform: scale(0) } to { opacity: 1; transform: scale(1) } }
+.fx-dot { animation: fx-dot .4s ease-out both; }
+@keyframes fx-reveal { from { clip-path: inset(-4px 100% -4px -4px) } to { clip-path: inset(-4px -4px -4px -4px) } }
+.fx-reveal { animation: fx-reveal 1.2s ease-out .5s backwards; }
+@keyframes pu { 0%, 100% { opacity: 1 } 50% { opacity: 0.35 } }
+.pulse-dot { animation: pu 1.2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

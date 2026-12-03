@@ -19,6 +19,8 @@ export interface LegalBasis {
   judul: string;
   ringkasan: string;
   perlu_verifikasi: boolean;
+  /** Boleh dipakai sebagai dasar hukum sebuah temuan (bukan soal kuota/definisi). */
+  untuk_temuan: boolean;
 }
 export interface DisabilityType {
   id: string;
@@ -40,7 +42,9 @@ export const DISABILITIES = disabilityData as DisabilityType[];
 export const ACCOMMODATIONS = accommodationData as Accommodation[];
 
 export const LEXICON_IDS = LEXICON.map((e) => e.id) as [string, ...string[]];
-export const LEGAL_IDS = LEGAL.map((e) => e.id) as [string, ...string[]];
+/** Model hanya boleh memilih dasar hukum yang relevan untuk temuan dan sudah diverifikasi. */
+export const DASAR_TEMUAN = LEGAL.filter((l) => l.untuk_temuan && !l.perlu_verifikasi);
+export const DASAR_TEMUAN_IDS = DASAR_TEMUAN.map((e) => e.id) as [string, ...string[]];
 export const RAGAM_IDS = DISABILITIES.map((e) => e.id) as [string, ...string[]];
 export const ACCOMMODATION_IDS = ACCOMMODATIONS.map((e) => e.id) as [string, ...string[]];
 

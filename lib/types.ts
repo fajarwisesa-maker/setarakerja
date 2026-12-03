@@ -59,7 +59,7 @@ export interface BatchLowongan {
   url: string;
   skor: number;
   durasi_detik: number;
-  temuan: { kutipan: string; tingkat: Temuan["tingkat"] }[];
+  temuan: Temuan[];
 }
 export interface BatchRingkasan {
   jumlah_lowongan: number;

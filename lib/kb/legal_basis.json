@@ -1,38 +1,58 @@
 [
   {
+    "id": "uu27_2026_p6",
+    "judul": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+    "ringkasan": "Setiap Tenaga Kerja memiliki kesempatan yang sama tanpa diskriminasi untuk memperoleh pekerjaan. Penjelasan pasal: termasuk perlakuan yang sama terhadap para penyandang disabilitas.",
+    "perlu_verifikasi": false,
+    "untuk_temuan": true
+  },
+  {
+    "id": "uu27_2026_p4",
+    "judul": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+    "ringkasan": "Asas nondiskriminasi. Penjelasan: hak dan kesempatan yang sama tanpa pembedaan, antara lain berdasarkan kondisi fisik (disabilitas, selama mampu melakukan pekerjaan).",
+    "perlu_verifikasi": false,
+    "untuk_temuan": true
+  },
+  {
     "id": "uu8_2016_p53",
     "judul": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 53",
     "ringkasan": "Pemerintah, pemerintah daerah, BUMN, dan BUMD wajib mempekerjakan paling sedikit 2% penyandang disabilitas dari jumlah pegawai; perusahaan swasta paling sedikit 1%.",
-    "perlu_verifikasi": false
+    "perlu_verifikasi": false,
+    "untuk_temuan": false
   },
   {
     "id": "uu8_2016_p11",
     "judul": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
     "ringkasan": "Penyandang disabilitas berhak memperoleh pekerjaan dari pemerintah, pemerintah daerah, atau swasta tanpa diskriminasi.",
-    "perlu_verifikasi": false
+    "perlu_verifikasi": false,
+    "untuk_temuan": true
   },
   {
     "id": "uu8_2016_p45",
     "judul": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 45",
     "ringkasan": "Pemberi kerja wajib menjamin proses rekrutmen, penerimaan, penempatan, dan pengembangan karier yang adil dan tanpa diskriminasi terhadap penyandang disabilitas.",
-    "perlu_verifikasi": true
+    "perlu_verifikasi": true,
+    "untuk_temuan": true
   },
   {
     "id": "uu8_2016_p50",
     "judul": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 50",
     "ringkasan": "Pemberi kerja wajib memberikan akomodasi yang layak dan fasilitas yang mudah diakses oleh tenaga kerja penyandang disabilitas.",
-    "perlu_verifikasi": true
+    "perlu_verifikasi": true,
+    "untuk_temuan": true
   },
   {
     "id": "uu8_2016_p4",
     "judul": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 4",
     "ringkasan": "Ragam penyandang disabilitas meliputi disabilitas fisik, intelektual, mental, dan sensorik (netra, rungu, wicara).",
-    "perlu_verifikasi": false
+    "perlu_verifikasi": false,
+    "untuk_temuan": false
   },
   {
     "id": "uu27_2026_p105",
     "judul": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 105",
-    "ringkasan": "Menegaskan kembali kuota pekerja disabilitas 2% untuk pemerintah dan BUMN serta 1% untuk swasta (menurut pemberitaan).",
-    "perlu_verifikasi": true
+    "ringkasan": "Pemerintah pusat, pemerintah daerah, BUMN, dan BUMD wajib mempekerjakan penyandang disabilitas paling sedikit 2% dari jumlah pekerja; perusahaan paling sedikit 1%. Berlaku sejak diundangkan 28 Oktober 2026.",
+    "perlu_verifikasi": false,
+    "untuk_temuan": false
   }
 ]

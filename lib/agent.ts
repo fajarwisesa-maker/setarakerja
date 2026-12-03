@@ -5,8 +5,8 @@ import {
   ACCOMMODATIONS,
   ACCOMMODATION_IDS,
   DISABILITIES,
-  LEGAL,
-  LEGAL_IDS,
+  DASAR_TEMUAN,
+  DASAR_TEMUAN_IDS,
   LEXICON_IDS,
   RAGAM_IDS,
   accommodationById,
@@ -132,7 +132,7 @@ const AnalisisSchema = z.object({
       tingkat: z.enum(TINGKAT),
       alasan: z.string().describe("Alasan singkat dikaitkan dengan tugas inti posisi ini"),
       saran: z.string().describe("Saran perbaikan kalimat syarat"),
-      dasar_hukum_id: z.enum(LEGAL_IDS),
+      dasar_hukum_id: z.enum(DASAR_TEMUAN_IDS),
     }),
   ),
 });
@@ -233,7 +233,7 @@ export async function analisisLowongan(
         type: "text",
         text: [
           "<daftar_dasar_hukum>",
-          ...LEGAL.map((l) => `- ${l.id}: ${l.judul}. ${l.ringkasan}`),
+          ...DASAR_TEMUAN.map((l) => `- ${l.id}: ${l.judul}. ${l.ringkasan}`),
           "</daftar_dasar_hukum>",
           "<kecocokan_leksikon>",
           hits.length

@@ -1,5 +1,5 @@
-import { Analyzer } from "@/components/Analyzer";
+import AppShell from "@/components/app-shell";
 
 export default function Home() {
-  return <Analyzer />;
+  return <AppShell />;
 }

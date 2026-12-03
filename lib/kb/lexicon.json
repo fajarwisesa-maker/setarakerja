@@ -1,90 +1,194 @@
 [
   {
     "id": "sehat_jasmani",
-    "pola": ["sehat jasmani dan rohani", "sehat jasmani & rohani", "sehat jasmani rohani", "sehat jasmani", "sehat fisik dan mental", "sehat secara fisik"],
+    "pola": [
+      "sehat jasmani dan rohani",
+      "sehat jasmani & rohani",
+      "sehat jasmani rohani",
+      "sehat jasmani",
+      "sehat fisik dan mental",
+      "sehat secara fisik"
+    ],
     "tingkat_default": "tinggi",
     "alasan": "Sering ditafsirkan sebagai 'fisik lengkap' sehingga menyingkirkan pelamar disabilitas, padahal tidak menyebut kemampuan kerja apa yang dibutuhkan.",
     "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
-    "dasar_hukum": ["uu8_2016_p11", "uu8_2016_p45"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4",
+      "uu8_2016_p11"
+    ]
   },
   {
     "id": "tidak_cacat",
-    "pola": ["tidak cacat", "tidak memiliki cacat", "bebas cacat", "tidak sedang cacat", "fisik sempurna", "kondisi fisik sempurna", "anggota tubuh lengkap", "tidak memiliki kekurangan fisik", "normal secara fisik"],
+    "pola": [
+      "tidak cacat",
+      "tidak memiliki cacat",
+      "bebas cacat",
+      "tidak sedang cacat",
+      "fisik sempurna",
+      "kondisi fisik sempurna",
+      "anggota tubuh lengkap",
+      "tidak memiliki kekurangan fisik",
+      "normal secara fisik"
+    ],
     "tingkat_default": "tinggi",
     "alasan": "Menolak penyandang disabilitas secara langsung tanpa melihat kemampuan kerja.",
     "saran": "Hapus syarat ini. Nilai pelamar berdasarkan kemampuan menjalankan tugas inti.",
-    "dasar_hukum": ["uu8_2016_p11", "uu8_2016_p45"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4",
+      "uu8_2016_p11"
+    ]
   },
   {
     "id": "penampilan",
-    "pola": ["berpenampilan menarik", "penampilan menarik", "good looking", "berwajah menarik", "good appearance"],
+    "pola": [
+      "berpenampilan menarik",
+      "penampilan menarik",
+      "good looking",
+      "berwajah menarik",
+      "good appearance"
+    ],
     "tingkat_default": "sedang",
     "alasan": "Subjektif dan tidak berkaitan dengan tugas; dapat menyingkirkan pelamar dengan perbedaan fisik.",
     "saran": "Ganti dengan: berpenampilan rapi dan profesional (jika memang berhadapan dengan pelanggan).",
-    "dasar_hukum": ["uu8_2016_p45"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4"
+    ]
   },
   {
     "id": "buta_warna",
-    "pola": ["tidak buta warna", "bebas buta warna", "tidak buta warna parsial", "tidak buta warna total"],
+    "pola": [
+      "tidak buta warna",
+      "bebas buta warna",
+      "tidak buta warna parsial",
+      "tidak buta warna total"
+    ],
     "tingkat_default": "perlu_kaji",
     "alasan": "Wajar untuk pekerjaan yang memang membedakan warna (misalnya teknisi kabel listrik), tetapi tidak untuk banyak pekerjaan administrasi.",
     "saran": "Pertahankan hanya jika tugas inti benar-benar membutuhkan pembedaan warna, dan sebutkan tugasnya.",
-    "dasar_hukum": ["uu8_2016_p45"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4"
+    ]
   },
   {
     "id": "tinggi_berat",
-    "pola": ["tinggi badan minimal", "tinggi badan min", "tinggi badan minimum", "berat badan proporsional", "berat badan ideal", "tinggi dan berat badan proporsional"],
+    "pola": [
+      "tinggi badan minimal",
+      "tinggi badan min",
+      "tinggi badan minimum",
+      "berat badan proporsional",
+      "berat badan ideal",
+      "tinggi dan berat badan proporsional"
+    ],
     "tingkat_default": "sedang",
     "alasan": "Syarat ukuran tubuh jarang terkait tugas dan dapat menyingkirkan pelamar disabilitas fisik.",
     "saran": "Hapus kecuali ada standar keselamatan kerja yang jelas untuk posisi ini.",
-    "dasar_hukum": ["uu8_2016_p45"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4"
+    ]
   },
   {
     "id": "penglihatan",
-    "pola": ["tidak berkacamata", "tidak memakai kacamata", "penglihatan normal", "mata normal", "penglihatan baik"],
+    "pola": [
+      "tidak berkacamata",
+      "tidak memakai kacamata",
+      "penglihatan normal",
+      "mata normal",
+      "penglihatan baik"
+    ],
     "tingkat_default": "perlu_kaji",
     "alasan": "Dapat menyingkirkan pelamar netra atau low vision, padahal banyak tugas bisa dikerjakan dengan pembaca layar atau pembesar layar.",
     "saran": "Sebutkan tugas yang membutuhkan penglihatan, lalu tawarkan akomodasi seperti pembaca layar.",
-    "dasar_hukum": ["uu8_2016_p45", "uu8_2016_p50"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4"
+    ]
   },
   {
     "id": "pendengaran",
-    "pola": ["pendengaran normal", "pendengaran baik", "tidak tuli", "mampu mendengar dengan baik"],
+    "pola": [
+      "pendengaran normal",
+      "pendengaran baik",
+      "tidak tuli",
+      "mampu mendengar dengan baik"
+    ],
     "tingkat_default": "perlu_kaji",
     "alasan": "Dapat menyingkirkan pelamar tuli, padahal banyak tugas bisa dikerjakan dengan komunikasi tertulis atau juru bahasa isyarat.",
     "saran": "Sebutkan tugas yang membutuhkan pendengaran, lalu tawarkan akomodasi komunikasi.",
-    "dasar_hukum": ["uu8_2016_p45", "uu8_2016_p50"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4"
+    ]
   },
   {
     "id": "kesehatan_jiwa",
-    "pola": ["tidak pernah dirawat jiwa", "bebas gangguan jiwa", "tidak memiliki riwayat gangguan jiwa", "sehat mental", "tidak memiliki gangguan mental"],
+    "pola": [
+      "tidak pernah dirawat jiwa",
+      "bebas gangguan jiwa",
+      "tidak memiliki riwayat gangguan jiwa",
+      "sehat mental",
+      "tidak memiliki gangguan mental"
+    ],
     "tingkat_default": "tinggi",
     "alasan": "Menyingkirkan penyandang disabilitas mental secara langsung tanpa penilaian kemampuan kerja.",
     "saran": "Hapus syarat ini. Gunakan penilaian kemampuan kerja yang relevan dengan posisi.",
-    "dasar_hukum": ["uu8_2016_p11", "uu8_2016_p45"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4",
+      "uu8_2016_p11"
+    ]
   },
   {
     "id": "surat_sehat",
-    "pola": ["surat keterangan sehat", "surat keterangan berbadan sehat", "surat sehat dari dokter", "keterangan sehat dari dokter"],
+    "pola": [
+      "surat keterangan sehat",
+      "surat keterangan berbadan sehat",
+      "surat sehat dari dokter",
+      "keterangan sehat dari dokter"
+    ],
     "tingkat_default": "sedang",
     "alasan": "Boleh diminta, tetapi berisiko dipakai untuk menolak pelamar disabilitas jika tidak dikaitkan dengan kemampuan kerja.",
     "saran": "Tegaskan bahwa surat sehat menilai kemampuan menjalankan tugas, bukan ada atau tidaknya disabilitas.",
-    "dasar_hukum": ["uu8_2016_p45"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4"
+    ]
   },
   {
     "id": "sim",
-    "pola": ["memiliki sim a", "memiliki sim c", "memiliki sim", "wajib memiliki sim", "sim a/c"],
+    "pola": [
+      "memiliki sim a",
+      "memiliki sim c",
+      "memiliki sim",
+      "wajib memiliki sim",
+      "sim a/c"
+    ],
     "tingkat_default": "perlu_kaji",
     "alasan": "Wajar jika mengemudi adalah tugas inti; jika tidak, dapat menyingkirkan pelamar disabilitas yang tidak bisa memperoleh SIM.",
     "saran": "Pertahankan hanya jika mengemudi adalah tugas inti posisi ini.",
-    "dasar_hukum": ["uu8_2016_p45"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4"
+    ]
   },
   {
     "id": "mobilitas_tinggi",
-    "pola": ["mobilitas tinggi", "siap kerja lapangan", "mampu berdiri lama", "mampu mengangkat beban"],
+    "pola": [
+      "mobilitas tinggi",
+      "siap kerja lapangan",
+      "mampu berdiri lama",
+      "mampu mengangkat beban"
+    ],
     "tingkat_default": "perlu_kaji",
     "alasan": "Wajar bila memang tugas inti; jika hanya sebagian kecil pekerjaan, dapat diakomodasi atau dibagi.",
     "saran": "Sebutkan porsi tugas fisik secara jelas dan apakah dapat diakomodasi.",
-    "dasar_hukum": ["uu8_2016_p50"]
+    "dasar_hukum": [
+      "uu27_2026_p6",
+      "uu27_2026_p4"
+    ]
   }
 ]

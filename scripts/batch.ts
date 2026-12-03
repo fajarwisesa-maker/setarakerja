@@ -7,6 +7,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { analisisLowongan, pesanGalat } from "../lib/agent";
+import { samarkan } from "../lib/anonim";
 import { parseCsv, toCsv } from "../lib/csv";
 import type { BatchFile, BatchLowongan, HasilAnalisis } from "../lib/types";
 
@@ -104,7 +105,7 @@ function tulisLaporan(semua: Rekaman[]) {
     url: r.hasil.lowongan.sumber_url,
     skor: r.hasil.skor,
     durasi_detik: r.hasil.durasi_detik,
-    temuan: r.hasil.temuan.map((t) => ({ kutipan: t.kutipan, tingkat: t.tingkat })),
+    temuan: r.hasil.temuan,
   }));
   const batch: BatchFile = {
     dibuat_pada: new Date().toISOString(),
@@ -116,7 +117,7 @@ function tulisLaporan(semua: Rekaman[]) {
       rata_durasi_detik: rata(ok.map((r) => r.hasil.durasi_detik)),
       frasa_teratas,
     },
-    lowongan,
+    lowongan: samarkan(lowongan),
   };
   mkdirSync(path.join(APP, "public"), { recursive: true });
   writeFileSync(path.join(APP, "public", "hasil-batch.json"), JSON.stringify(batch, null, 2));
@@ -141,7 +142,7 @@ function tulisLaporan(semua: Rekaman[]) {
   const md = `# Ringkasan Batch SetaraKerja Agent
 
 Dibuat: ${batch.dibuat_pada}
-Sumber data: evidence/postings.csv (lowongan publik, disalin manual beserta URL)
+Sumber data: evidence/postings.csv (lowongan publik dari URL yang tercantum; lihat catatan metode)
 
 ## Angka utama
 | Metrik | Nilai |

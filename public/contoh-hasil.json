@@ -1,0 +1,145 @@
+{
+  "lowongan": {
+    "perusahaan": "PT Contoh Nusantara (Persero)",
+    "posisi": "Staf Administrasi Keuangan",
+    "sumber_url": ""
+  },
+  "skor": 26,
+  "langkah": [
+    {
+      "nama": "baca",
+      "status": "selesai"
+    },
+    {
+      "nama": "tandai",
+      "status": "selesai"
+    },
+    {
+      "nama": "petakan",
+      "status": "selesai"
+    },
+    {
+      "nama": "akomodasi",
+      "status": "selesai"
+    },
+    {
+      "nama": "tulis_ulang",
+      "status": "selesai"
+    }
+  ],
+  "tugas_inti": [
+    "Menginput transaksi harian ke sistem akuntansi",
+    "Menyusun laporan keuangan bulanan",
+    "Merekonsiliasi rekening bank",
+    "Mengarsipkan dokumen keuangan"
+  ],
+  "temuan": [
+    {
+      "kutipan": "Sehat jasmani dan rohani",
+      "alasan": "Sering ditafsirkan sebagai syarat fisik lengkap yang dapat menyingkirkan pelamar disabilitas, padahal tidak relevan dengan kemampuan melakukan tugas administrasi keuangan.",
+      "saran": "Ganti dengan: mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak.",
+      "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+      "dasar_hukum_perlu_verifikasi": false,
+      "tingkat": "tinggi",
+      "sumber": "leksikon"
+    },
+    {
+      "kutipan": "Tidak buta warna",
+      "alasan": "Tidak ada tugas inti dalam administrasi keuangan yang memerlukan kemampuan membedakan warna secara spesifik.",
+      "saran": "Hapus syarat tidak buta warna karena tidak esensial untuk posisi staf administrasi.",
+      "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 6",
+      "dasar_hukum_perlu_verifikasi": false,
+      "tingkat": "tinggi",
+      "sumber": "leksikon"
+    },
+    {
+      "kutipan": "Berpenampilan menarik",
+      "alasan": "Bersifat subjektif, tidak berkaitan dengan kompetensi administrasi keuangan, dan berpotensi mendiskriminasi pelamar dengan perbedaan fisik.",
+      "saran": "Ganti dengan: berpenampilan rapi dan profesional.",
+      "dasar_hukum": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas, Pasal 11",
+      "dasar_hukum_perlu_verifikasi": false,
+      "tingkat": "sedang",
+      "sumber": "leksikon"
+    },
+    {
+      "kutipan": "Tinggi badan minimal 160 cm",
+      "alasan": "Persyaratan ukuran tubuh tidak berkaitan dengan tugas administrasi keuangan dan dapat menyingkirkan pelamar disabilitas fisik tertentu.",
+      "saran": "Hapus syarat tinggi badan karena tidak relevan dengan tugas inti.",
+      "dasar_hukum": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, Pasal 4 huruf a",
+      "dasar_hukum_perlu_verifikasi": false,
+      "tingkat": "sedang",
+      "sumber": "leksikon"
+    }
+  ],
+  "syarat_aman": [],
+  "peta_disabilitas": [
+    {
+      "ragam": "daksa",
+      "nama": "Fisik (daksa)",
+      "status": "bisa_akomodasi",
+      "alasan": "Tugas administrasi dan pengarsipan dapat dikerjakan dengan meja yang aksesibel serta akses gedung yang memadai.",
+      "akomodasi": [
+        "Meja dengan tinggi yang bisa diatur dan ruang untuk kursi roda",
+        "Ramp, lift, toilet aksesibel, dan jalur bebas hambatan"
+      ],
+      "biaya": "tinggi"
+    },
+    {
+      "ragam": "netra",
+      "nama": "Sensorik netra",
+      "status": "bisa_akomodasi",
+      "alasan": "Input data dan laporan keuangan dapat dilakukan menggunakan pembaca layar dan dokumen digital yang aksesibel.",
+      "akomodasi": [
+        "Pembaca layar gratis (NVDA) dan dokumen yang bisa dibaca mesin",
+        "Dokumen digital yang aksesibel (bukan hasil pindai), bahasa sederhana bila perlu"
+      ],
+      "biaya": "rendah"
+    },
+    {
+      "ragam": "rungu",
+      "nama": "Sensorik rungu",
+      "status": "bisa_akomodasi",
+      "alasan": "Komunikasi koordinasi keuangan dapat dilakukan secara tertulis dan menggunakan takarir pada rapat.",
+      "akomodasi": [
+        "Komunikasi utama lewat chat, email, dan catatan rapat tertulis",
+        "Takarir otomatis (caption) pada rapat daring"
+      ],
+      "biaya": "rendah"
+    },
+    {
+      "ragam": "wicara",
+      "nama": "Sensorik wicara",
+      "status": "bisa_akomodasi",
+      "alasan": "Komunikasi kerja dengan tim terkait tugas keuangan dapat dilakukan sepenuhnya melalui media tertulis.",
+      "akomodasi": [
+        "Komunikasi utama lewat chat, email, dan catatan rapat tertulis"
+      ],
+      "biaya": "rendah"
+    },
+    {
+      "ragam": "intelektual",
+      "nama": "Intelektual",
+      "status": "bisa_akomodasi",
+      "alasan": "Penyusunan laporan dan pengarsipan memerlukan instruksi terstruktur serta pendampingan kerja di awal.",
+      "akomodasi": [
+        "Instruksi tertulis langkah demi langkah dan daftar periksa",
+        "Rekan pendamping (buddy) atau job coach di masa awal"
+      ],
+      "biaya": "sedang"
+    },
+    {
+      "ragam": "mental",
+      "nama": "Mental (psikososial)",
+      "status": "bisa_akomodasi",
+      "alasan": "Pengelolaan tugas harian didukung dengan instruksi terstruktur dan lingkungan kerja yang tenang untuk konsentrasi.",
+      "akomodasi": [
+        "Instruksi tertulis langkah demi langkah dan daftar periksa",
+        "Tempat kerja yang lebih tenang atau peredam bising"
+      ],
+      "biaya": "rendah"
+    }
+  ],
+  "versi_inklusif": "PT Contoh Nusantara (Persero) membuka lowongan:\nStaf Administrasi Keuangan\n\nTanggung jawab:\n- Menginput transaksi harian ke sistem akuntansi\n- Menyusun laporan keuangan bulanan\n- Merekonsiliasi rekening bank\n- Mengarsipkan dokumen keuangan\n\nPersyaratan:\n- Pendidikan minimal D3 Akuntansi\n- Menguasai Microsoft Excel\n- Mampu menjalankan tugas inti posisi ini, dengan atau tanpa akomodasi yang layak\n- Berpenampilan rapi dan profesional\n- Bersedia ditempatkan di Jakarta\n\nKami sangat menyambut pelamar penyandang disabilitas dan mengundang Anda untuk menyampaikan kebutuhan akomodasi yang diperlukan selama proses seleksi.\n\nKirim lamaran melalui portal karier perusahaan paling lambat 31 Desember 2026.",
+  "durasi_detik": 8,
+  "dianalisis_pada": "2026-12-03T11:02:05.964Z"
+}
